@@ -172,9 +172,16 @@ header p {
 }
 
 .icon {
-  width: 28px;
-  height: 28px;
-  fill: currentColor;
+    width: 28px;
+    height: 28px;
+    fill: currentColor;
+}
+
+.icon-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 6px; /* slightly round the corners if it's a square icon, or just for smoothness */
 }
 
 /* Brand Colors on Hover (Optional, or keep monochrome for ultra-minimalism) 
@@ -207,6 +214,7 @@ footer {
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
+    align-items: center;
 }
 
 .credits a {

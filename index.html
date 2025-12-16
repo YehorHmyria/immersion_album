@@ -10,18 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     
-    <!-- SVG Icons for services -->
-    <svg style="display: none;">
-        <symbol id="icon-spotify" viewBox="0 0 24 24">
-            <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z" fill="currentColor"/>
-        </symbol>
-        <symbol id="icon-apple" viewBox="0 0 24 24">
-             <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm3.32 15.693c-1.782.016-3.16 1.01-3.518 2.528-.064.268-.082.544-.116.818-.176 1.4-.95 2.457-2.193 3.033-.45.21-.93.33-1.443.377-.302.028-.528.19-.64.492-.12.325-.048.605.183.85.183.195.42.326.677.393 2.682.692 5.11-.205 6.89-2.144.194-.21.35-.455.54-.666.88-.972 2.057-1.464 3.344-1.428 1.127.03 2.073.504 2.73 1.43.72.998.823 2.115.417 3.23-.498 1.378-1.535 2.28-2.898 2.628-1.353.346-2.65-.02-3.82-.78-.25-.163-.515-.31-.83-.33-.266-.018-.473.122-.585.355-.127.26-.08.52.08.756.47.69.47.69 1.22.98 1.393.538 2.827.61 4.254.25 2.06-.52 3.6-1.83 4.323-3.837.624-1.73.39-3.44-.53-5.013-.91-1.56-2.45-2.508-4.237-2.7-.202-.02-.408-.02-.612-.02v-.003z" fill="currentColor"/>
-        </symbol>
-        <symbol id="icon-youtube" viewBox="0 0 24 24">
-            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" fill="currentColor"/>
-        </symbol>
-    </svg>
+    <!-- Custom SVGs are now loaded as images -->
     <div class="bg-blur"></div>
     <div class="main-container">
         <div class="card">
@@ -33,28 +22,28 @@
             <header>
                 <h1>Velvet Noir</h1>
                 <p>Immersion</p>
-            </header>
+            </header>d
 
             <div class="links-container">
-                <a href="#" class="service-link spotify">
+                <a href="https://open.spotify.com/album/2peDSFua2NYxf1d8V2J7rg?si=pmhWS-ofT8uY1XOskPfAQA" class="service-link spotify">
                     <span class="icon-box">
-                        <svg class="icon"><use href="#icon-spotify"></use></svg>
+                        <img src="assets/spotify.svg" alt="Spotify" class="icon-img">
                     </span>
                     <span class="service-name">Listen on Spotify</span>
                     <span class="action-text">Play</span>
                 </a>
 
-                <a href="#" class="service-link apple">
+                <a href="https://music.apple.com/ua/album/immersion-ep/1860630451" class="service-link apple">
                     <span class="icon-box">
-                        <svg class="icon"><use href="#icon-apple"></use></svg>
+                        <img src="assets/applemusic.svg" alt="Apple Music" class="icon-img">
                     </span>
                     <span class="service-name">Listen on Apple Music</span>
                     <span class="action-text">Play</span>
                 </a>
 
-                <a href="#" class="service-link youtube">
+                <a href="https://music.youtube.com/playlist?list=OLAK5uy_mJ4NRsV8U-5ipWA1v2FO6gTOBgh9z8Mvg&si=Efwwx28Fw_pOfXo2" class="service-link youtube">
                     <span class="icon-box">
-                         <svg class="icon"><use href="#icon-youtube"></use></svg>
+                         <img src="assets/ytmusic.svg" alt="YouTube Music" class="icon-img">
                     </span>
                     <span class="service-name">Listen on YouTube Music</span>
                     <span class="action-text">Play</span>
@@ -63,7 +52,7 @@
             
             <footer>
                 <p>&copy; 2025 Immersion. All rights reserved.</p>
-                <p class="credits"><a href="https://www.instagram.com/yehorhmyria" target="_blank" rel="noopener noreferrer">Made by Yehor Hmyria</a></p>
+                <p class="credits"><a href="https://www.instagram.com/y_hmyria" target="_blank" rel="noopener noreferrer">Made by Yehor Hmyria</a></p>
             </footer>
         </div>
     </div>
